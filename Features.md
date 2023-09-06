@@ -9,3 +9,6 @@
     2. Users should be able to create new comments on a Recipe.
     3. Users should be able to edit their comment on a Recipe.
     4. Users should be able to delete their comment from a Recipe.
+
+## Future Features
+    1. Search bar
