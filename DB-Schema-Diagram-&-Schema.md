@@ -9,7 +9,6 @@
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | id                | integer   | not null, primary key     |
-
 | firstName         | string    | not null                  |
 | lastName          | string    | not null                  |
 | username          | string    | not null                  |
