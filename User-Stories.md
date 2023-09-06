@@ -39,7 +39,7 @@
     * I can log out of my account and be redirected to a page displaying all recipes.
       * So that I can easily log out to keep my information secure.
 
-## Photos
+## Recipes
 
 ### Create Recipe
 
