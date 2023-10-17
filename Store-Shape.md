@@ -24,6 +24,8 @@ store = {
             Author: {
                 authorData
             }
+            bookmark_user_ids: 
+                [bookmark_user_ids]
         },
         currentUserRecipes: {
             [recipeId]: {
