@@ -46,3 +46,12 @@
 
 * `userId` references `users` table
 * `recipeId` references `recipes` table
+
+## `bookmarks`
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| userId            | integer   | not null, foreign key     |
+| recipeId          | integer   | not null, foreign key     |
+
+* `userId` references `users` table
+* `recipeId` references `recipes` table
