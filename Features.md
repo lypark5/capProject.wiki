@@ -11,7 +11,9 @@
     4. Users should be able to delete their comment from a recipe.
 
 ## Bookmarks
-    1. Users should be able to bookmark a recipe
+    1. Users should be able to bookmark a recipe.
+    2. Users should be able to unbookmark a recipe.
+    3. Users should be able to view all their bookmarks.
 
-## Future Features
+## Bonus Feature
     1. Search bar
