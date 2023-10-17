@@ -26,25 +26,9 @@ store = {
             }
             bookmark_user_ids: 
                 [bookmark_user_ids]
-        },
-        currentUserRecipes: {
-            [recipeId]: {
-                recipeData
-            }
         }
     },
     comments: {
-        userComments: {
-            [commentId]: {
-                commentData,
-                Author: {
-                    authorData
-                },
-                Recipe: {
-                    recipeData
-                }
-            }
-        },
         recipeComments: {
             [commentId]: {
                 commentData,
@@ -53,7 +37,7 @@ store = {
                 }
             }
         }
-    },
+    }
   };
   
 ```
