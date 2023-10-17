@@ -51,12 +51,18 @@
 
 * As a logged out user, I will only be able to view a landing page with the following:
   * Background image
-  * Demo User button, center-page
-  * Nav-bar with login/signup options at the top
+  * A button to open a modal to log in or sign up
+  * Logo on the top of the page
 
 * As a logged in user, I want to view all recipes by all users.
   * When I'm on the `/` page:
     * I can view all recipes.
+
+* As a logged in user, I want to be able to view all recipes I posted.
+  * When I'm on the `/recipes/manage` page:
+    * I can view all recipes I posted.
+    * I can edit all recipes I posted.
+    * I can delete all recipes I posted.
 
 * As a logged in user, I want to be able to view a specific recipe's details and its associated comments.
   * When I'm on the `/recipes/:id` page:
@@ -90,13 +96,37 @@
 
 ### Editing Comments
 
-* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment when I'm on the associated recipe detail's page.
+* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment when I'm on the associated recipe details page.
   * When I'm on the `/recipes/:recipeId` page, and the comment's userId matches my id:
     * I can click "Edit" to permanently update a comment I have posted.
 
 ### Deleting Comments
 
-* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment when I'm on the associated recipe detail's page.
+* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment when I'm on the associated recipe details page.
   * When I'm on the `/recipes/:recipeId` page, and the comment's userId matches my id:
     * I can click "Delete" to permanently delete a comment I have posted.
+
+## Bookmarks
+
+### Bookmark Recipe
+
+* As a logged in user, I want to be able to bookmark a recipe when I'm on the recipe details page.
+  * When I'm on the `/recipes/:recipeId` page:
+    * I can click the bookmark icon to add the recipe to my bookmarks collection.
+
+### Unbookmark Recipe
+* As a logged in user, I want to be able to unbookmark a recipe when I'm on the recipe details page.
+  * When I'm on the `/recipes/:recipeId` page:
+    * I can click the unbookmark icon to remove the recipe from my bookmarks collection.
+  * When I'm on the `/:userId/bookmarks` page:
+    * I can click the unbookmark button to remove that recipe from my bookmarks collection.
+
+### View All Bookmarks
+* As a logged in user, I want to be able to view all recipes I have bookmarked.
+  * When I'm on the `/recipes/:recipeId` page:
+    * I can view if the current recipe is bookmarked or unbookmarked by looking at the icon button.
+  * When I'm on the `/:userId/bookmarks` page:
+    * I can view all my bookmarked recipes.
+   
+
 
