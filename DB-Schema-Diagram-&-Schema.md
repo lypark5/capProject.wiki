@@ -1,6 +1,6 @@
 # **Database Schema Diagram**
 
-![image (1)](https://github.com/lypark5/capProject/assets/109641908/f03d8464-3a28-46b6-918d-e502a82f3240)
+![image](https://github.com/lypark5/capProject/assets/109641908/5cb63d7b-dc9f-4b8c-b9b5-ac6dc0396650)
 
 # **Database Schema**
 
