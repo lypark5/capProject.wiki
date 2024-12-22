@@ -1,3 +1,8 @@
+# Database Schema
+
+![image](https://github.com/user-attachments/assets/47e6a2ce-55c0-4ddf-bc69-f206df4f7382)
+
+
 # User Stories
 
 ## Users
